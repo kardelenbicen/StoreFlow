@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kardelenbicen\\Source\\Repos\\StoreFlow\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ACFF93EB-C3FC-4B8A-967D-EFA840FCA87E}|StoreFlow\\StoreFlow.csproj|c:\\users\\kardelenbicen\\source\\repos\\storeflow\\storeflow\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACFF93EB-C3FC-4B8A-967D-EFA840FCA87E}|StoreFlow\\StoreFlow.csproj|solutionrelative:storeflow\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACFF93EB-C3FC-4B8A-967D-EFA840FCA87E}|StoreFlow\\StoreFlow.csproj|c:\\users\\kardelenbicen\\source\\repos\\storeflow\\storeflow\\views\\shared\\components\\_cardstatisticdashboardcomponentpartial\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACFF93EB-C3FC-4B8A-967D-EFA840FCA87E}|StoreFlow\\StoreFlow.csproj|solutionrelative:storeflow\\views\\shared\\components\\_cardstatisticdashboardcomponentpartial\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\kardelenbicen\\Source\\Repos\\StoreFlow\\StoreFlow\\Views\\Shared\\Components\\_CardStatisticDashboardComponentPartial\\Default.cshtml",
+              "RelativeDocumentMoniker": "StoreFlow\\Views\\Shared\\Components\\_CardStatisticDashboardComponentPartial\\Default.cshtml",
+              "ToolTip": "C:\\Users\\kardelenbicen\\Source\\Repos\\StoreFlow\\StoreFlow\\Views\\Shared\\Components\\_CardStatisticDashboardComponentPartial\\Default.cshtml",
+              "RelativeToolTip": "StoreFlow\\Views\\Shared\\Components\\_CardStatisticDashboardComponentPartial\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T14:12:37.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kardelenbicen\\Source\\Repos\\StoreFlow\\StoreFlow\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "StoreFlow\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kardelenbicen\\Source\\Repos\\StoreFlow\\StoreFlow\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "StoreFlow\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAACQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-14T11:30:40.308Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
